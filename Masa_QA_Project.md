@@ -19,6 +19,6 @@ The decomposition of the list of functions is presented in a google doc: [SUT](h
 * Functionality
 * Сompatibility
 
-## Test Case Examples: [[Test Cases](https://github.com/irayzberg/IlyaRaizQA/wiki/Test-Cases-Examples)](https://github.com/irayzberg/Masa_QA_Project/wiki/Test_Cases_Examples)
+## Test Case Examples: [Test_Cases](https://github.com/irayzberg/Masa_QA_Project/wiki/Test_Cases_Examples)
 
-## Bugs Examples: [Bug 1](https://github.com/irayzberg/IlyaRaizQA/wiki/Example-of-Bugs-%E2%84%961), [Bug 2](https://github.com/irayzberg/IlyaRaizQA/wiki/Example-of-Bugs-%E2%84%962), [Bug 3](https://github.com/irayzberg/IlyaRaizQA/wiki/Example-of-Bugs-%E2%84%963)
+## Bugs Examples: 
