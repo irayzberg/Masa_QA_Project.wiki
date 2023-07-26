@@ -21,4 +21,4 @@ The decomposition of the list of functions is presented in a google doc: [SUT](h
 
 ## Test Case Examples: [Test_Cases](https://github.com/irayzberg/Masa_QA_Project/wiki/Test_Cases_Examples)
 
-## Bugs Examples: [Bug_№1](https://github.com/irayzberg/Masa_QA_Project/wiki/Bug_%E2%84%961_Example)
+## Bugs Examples: [Bug_№1](https://github.com/irayzberg/Masa_QA_Project/wiki/Bug_%E2%84%961_Example), [Bug_№2](https://github.com/irayzberg/Masa_QA_Project/wiki/Bug_%E2%84%962_Example)
